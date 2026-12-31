@@ -1,9 +1,38 @@
-venv
+# Python virtual environments
+venv/
+.venv/
+env/
 
-__pycache__
-
-.env
-
+# Python cache and compiled files
+__pycache__/
 *.pyc
+*.pyo
+*.pyd
+.pytest_cache/
 
-.vscode
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Frontend dependencies
+node_modules/
+
+# Frontend build output
+dist/
+dist-ssr/
+.vite/
+
+# Vercel deployment
+.vercel/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Log files
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
