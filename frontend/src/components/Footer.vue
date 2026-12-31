@@ -1,4 +1,8 @@
-vue
+<script setup>
+const currentYear = new Date().getFullYear()
+</script>vue
+
+
 <template>
 
 <footer
@@ -31,7 +35,7 @@ class="mt-2 text-slate-400"
 
 >
 
-Multi-Agent Decision Intelligence Platform powered by GitHub Models, Microsoft Foundry IQ and Azure.
+Multi-Agent Decision Intelligence Platform powered by Groq, Google Gemini, Cloudflare Workers AI and SQLite RAG.
 
 </p>
 
@@ -41,7 +45,8 @@ class="mt-4 text-sm text-slate-500"
 
 >
 
-© 2026 WarRoom AI
+<!-- © 2026 WarRoom AI -->
+© {{ currentYear }} WarRoom AI
 
 </p>
 
