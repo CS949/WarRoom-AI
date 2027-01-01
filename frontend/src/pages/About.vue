@@ -273,14 +273,14 @@ const technologyStack = [
 
   {
     icon: "🚀",
-    category: "Planned Deployment",
-    technologies: [
-      "Vercel Free Hobby Tier",
-      "GitHub",
-      "Vue.js / Vite Frontend",
-      "Python / Flask API",
-      "Serverless Deployment"
-    ]
+category: "Planned Deployment",
+technologies: [
+  "Render Free Tier",
+  "GitHub",
+  "Vue.js / Vite Frontend",
+  "Python / Flask API",
+  "Static Site + Web Service"
+]
   }
 ];
 
